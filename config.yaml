@@ -1,0 +1,4 @@
+batchsize_train: 5000
+batchsize_test: 1000
+EPOCH: 10
+worker_num: 4
